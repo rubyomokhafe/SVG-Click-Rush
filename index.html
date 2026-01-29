@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SVG Click Rush</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="top">
+    <h1>SVG Click Rush</h1>
+    <div class="hud">
+      <div>Score: <span id="score">0</span></div>
+      <div>Time: <span id="time">30</span>s</div>
+      <button id="startBtn">Start</button>
+      <button id="resetBtn">Reset</button>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <svg id="board" viewBox="0 0 900 520" role="img" aria-label="Game board">
+      <rect x="0" y="0" width="900" height="520" class="bg"></rect>
+      <text x="450" y="260" text-anchor="middle" class="hint" id="hintText">
+        Click Start — then click the targets!
+      </text>
+      <g id="targets"></g>
+    </svg>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>

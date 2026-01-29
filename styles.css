@@ -1,0 +1,10 @@
+* { box-sizing: border-box; font-family: system-ui, Arial, sans-serif; }
+body { margin: 0; background: #0b1220; color: #e8eefc; }
+.top { padding: 16px; border-bottom: 1px solid rgba(255,255,255,0.12); }
+.hud { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+button { padding: 8px 12px; border: 0; border-radius: 10px; cursor: pointer; }
+.wrap { padding: 16px; display: grid; place-items: center; }
+#board { width: min(900px, 95vw); height: auto; border-radius: 16px; overflow: hidden; }
+.bg { fill: #101a33; }
+.hint { fill: rgba(232,238,252,0.7); font-size: 20px; }
+.target { cursor: pointer; }
